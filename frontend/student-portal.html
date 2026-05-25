@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Portal</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        HMS <span style="font-size: 0.8rem; color: #ccc">| Student</span>
+      </div>
+      <nav><a href="/">Home</a></nav>
+    </header>
+
+    <div class="container">
+      <div class="card">
+        <h2><i class="fas fa-edit"></i> Submit Maintenance Request</h2>
+
+        <form id="requestForm">
+          <div class="form-group">
+            <label>Student Name</label>
+            <input
+              type="text"
+              id="studentName"
+              required
+              placeholder="Full Name"
+            />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Hall of Residence</label>
+              <select id="hall" required>
+                <option value="">Select Hall...</option>
+                <option value="White">White</option>
+                <option value="Crystal">Crystal</option>
+                <option value="Diamond">Diamond</option>
+                <option value="Emerald">Emerald</option>
+                <option value="Topaz">Topaz</option>
+                <option value="Nelson Mandela">Nelson Mandela</option>
+                <option value="Bethel">Bethel</option>
+                <option value="Ogden">Ogden</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Room Number</label>
+              <input
+                type="text"
+                id="roomNumber"
+                required
+                placeholder="e.g. A205"
+              />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label>Category</label>
+              <select id="issueCategory" required>
+                <option value="">Select Category...</option>
+                <option value="Plumbing">Plumbing</option>
+                <option value="Electrical">Electrical</option>
+                <option value="Furniture">Furniture</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Priority Level</label>
+              <select id="priority" required>
+                <option value="Low">Low</option>
+                <option value="Medium" selected>Medium</option>
+                <option value="High">High (Urgent)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label>Description</label>
+            <textarea
+              id="description"
+              rows="4"
+              required
+              placeholder="Describe the issue..."
+            ></textarea>
+          </div>
+
+          <button type="submit">Submit Request</button>
+        </form>
+        <div
+          id="message"
+          style="margin-top: 1rem; font-weight: bold; text-align: center"
+        ></div>
+      </div>
+    </div>
+
+    <script src="js/student.js"></script>
+  </body>
+</html>
