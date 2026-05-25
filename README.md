@@ -18,6 +18,7 @@ For Students (Student Portal)
 - Mark requests as Low, Medium, or High priority.
 
 For Administrators (Admin Dashboard)
+
 - Centralized Dashboard: View all incoming requests in one place.
 - Track total, pending, in-progress, and resolved requests.
 - Update request status (Pending → In Progress → Resolved).
